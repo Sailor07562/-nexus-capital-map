@@ -19,3 +19,5 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'test_stock_review_gate.py' -v
       - name: Validate repository stock-review packets
         run: python3 scripts/stock_review_gate.py check-repository
+      - name: Run Nexus stock lookup regression tests
+        run: node --test tests/stock_lookup.test.cjs tests/stock_history.test.cjs
