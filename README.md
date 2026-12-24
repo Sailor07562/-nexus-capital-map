@@ -29,6 +29,9 @@ for the governing principles and promotion rules.
 
 ## Stock-review starting point
 
+Use the [read-only stock lookup](reviews/stock/LOOKUP.md) to recover existing
+cards, source links and unresolved leads before starting a new review.
+
 Before preparing or updating a Nexus stock review, use the
 [Investment Analysis Doctrine and reusable review checklist](docs/governance/NEXUS_INVESTMENT_ANALYSIS_DOCTRINE_20261001.md)
 (`NDU-20261001-002`). Complete its company-specific evidence record and state

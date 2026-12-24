@@ -14,6 +14,11 @@ and receipts. For stock work, also consult the LB Access & Retrieval Tracker,
 the stock discovery packet, and available relevant chats. Preserve source dates,
 links, review status, conflicts, and unresolved identity questions.
 
+For stock discovery, follow [the read-only card lookup](reviews/stock/LOOKUP.md).
+Check `nexus.equity_research_cards` directly, even when use cases, instrument
+links or Command Tower activity are empty. Reuse the returned card IDs and
+distinguish unresolved references from a failed read.
+
 If a required source or chat route is unavailable, report
 `retrieval_unavailable` for that route. If a trusted expected hash is unavailable,
 report that limitation. Use existing work before proposing new research.

@@ -1,5 +1,8 @@
 # Stock review entrypoint
 
+First [look up existing research](LOOKUP.md) by symbol and retain each card ID.
+The lookup is independent of the completion gate below.
+
 Use the executable gate, which reads the current checkout's
 [doctrine](../../docs/governance/NEXUS_INVESTMENT_ANALYSIS_DOCTRINE_20261001.md)
 on every call. It does not depend on conversational memory.
